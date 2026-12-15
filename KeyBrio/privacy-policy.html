@@ -60,7 +60,8 @@
       <ul>
         <li>No account, no advertising, no tracking.</li>
         <li>Crash reports and app usage help fix problems and improve the app.</li>
-        <li>Your recordings, MIDI files and practice scores stay on your device.</li>
+        <li>Your recordings, MIDI files and their names stay on your device.</li>
+        <li>You can turn off usage and crash data in the app.</li>
       </ul>
     </div>
 
@@ -68,11 +69,14 @@
     <p>KeyBrio uses two Google Firebase services to find crashes and improve the app. Data is sent only when the device is online.</p>
     <ul>
       <li><strong>Firebase Crashlytics</strong> collects crash reports: the stack trace, app version, device model, iOS version, available memory and disk space, and an installation identifier created by Crashlytics.</li>
-      <li><strong>Google Analytics for Firebase</strong> collects app usage: app opens, screens viewed, session length, app version, device model, iOS version, language, approximate country and an app instance identifier.</li>
+      <li><strong>Google Analytics for Firebase</strong> collects app usage: app opens, screens viewed, session length, features and instrument voices used, which built-in exercise you practiced with its star rating, accuracy and duration, whether an import or playback succeeded, the length of recordings you save, app version, device model, iOS version, language, approximate country and an app instance identifier. These events never include file names, track titles, notes you play or recording content.</li>
     </ul>
-    <p>This data is not linked to your name, email address or Apple ID. KeyBrio does not collect the advertising identifier (IDFA) and does not use this data for advertising.</p>
-    <p>KeyBrio does not send your recordings, microphone audio, MIDI files, imported files, practice scores or settings to the developer or to Google.</p>
+    <p>This data is not linked to your name, email address or Apple ID. KeyBrio does not collect the advertising identifier (IDFA) and does not share this data with advertising networks or use it to target ads.</p>
+    <p>KeyBrio does not send your recordings, microphone audio, MIDI files, imported files or their names, practice history or settings to the developer or to Google.</p>
     <p>Google processes this data on the developer's behalf. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
+    <h2>Your choices</h2>
+    <p>To stop sending usage and crash data, open Audio Library, choose Privacy Policy and turn off Share Usage and Crash Data. Usage data stops at once and crash reports stop from the next launch.</p>
 
     <h2>Data on your device</h2>
     <p>The app stores practice progress, settings, imported files and recordings on your device. It requests microphone access when you choose to record with the microphone. You can review microphone, Bluetooth and local network permissions in iOS Settings.</p>

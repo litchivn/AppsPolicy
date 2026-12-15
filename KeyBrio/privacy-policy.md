@@ -9,13 +9,17 @@ KeyBrio is a piano practice and MIDI app. It works offline and requires no accou
 KeyBrio uses two Google Firebase services to find crashes and improve the app. Data is sent only when the device is online.
 
 - **Firebase Crashlytics** collects crash reports: the stack trace, app version, device model, iOS version, available memory and disk space, and an installation identifier created by Crashlytics.
-- **Google Analytics for Firebase** collects app usage: app opens, screens viewed, session length, app version, device model, iOS version, language, approximate country and an app instance identifier.
+- **Google Analytics for Firebase** collects app usage: app opens, screens viewed, session length, features and instrument voices used, which built-in exercise you practiced with its star rating, accuracy and duration, whether an import or playback succeeded, the length of recordings you save, app version, device model, iOS version, language, approximate country and an app instance identifier. These events never include file names, track titles, notes you play or recording content.
 
-This data is not linked to your name, email address or Apple ID. KeyBrio does not collect the advertising identifier (IDFA) and does not use this data for advertising.
+This data is not linked to your name, email address or Apple ID. KeyBrio does not collect the advertising identifier (IDFA) and does not share this data with advertising networks or use it to target ads.
 
-KeyBrio does not send your recordings, microphone audio, MIDI files, imported files, practice scores or settings to the developer or to Google.
+KeyBrio does not send your recordings, microphone audio, MIDI files, imported files or their names, practice history or settings to the developer or to Google.
 
 Google processes this data on the developer's behalf. See the [Google Privacy Policy](https://policies.google.com/privacy) and [Privacy and Security in Firebase](https://firebase.google.com/support/privacy).
+
+## Your choices
+
+To stop sending usage and crash data, open Audio Library, choose Privacy Policy and turn off Share Usage and Crash Data. Usage data stops at once and crash reports stop from the next launch.
 
 ## Data on your device
 
