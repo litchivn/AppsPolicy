@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TimeProof Privacy Policy</title>
+<meta name="description" content="How the TimeProof timestamp and GPS camera app handles location, media, advertising, and diagnostic data.">
+<style>
+  :root {
+    --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569; --line: #e2e8f0;
+    --accent: #0284c7; --navy: #0c4a6e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b1120; --card: #111827; --ink: #f1f5f9; --muted: #94a3b8; --line: #1e293b; --accent: #38bdf8; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  header {
+    background: linear-gradient(150deg, #0369a1 0%, var(--navy) 60%, #082f49 100%);
+    color: #f0f9ff; padding: 48px 20px 40px;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+  .brand-badge {
+    width: 44px; height: 44px; border-radius: 11px; background: rgba(255,255,255,.16);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 20px; color: #ffffff;
+  }
+  .brand span { font: 600 20px/1 Georgia, serif; letter-spacing: .01em; }
+  h1 { font: 600 clamp(30px, 6vw, 42px)/1.15 Georgia, serif; margin: 0 0 10px; }
+  .date { color: #7dd3fc; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin: 0; }
+  main { padding: 28px 20px 56px; }
+  .summary {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; margin: 0 0 32px;
+  }
+  .summary ul { margin: 0; padding-left: 20px; }
+  .summary li { margin: 6px 0; }
+  h2 { font: 600 22px/1.3 Georgia, serif; margin: 36px 0 10px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  p, li { color: var(--ink); }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  footer { border-top: 1px solid var(--line); padding: 22px 20px 40px; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><div class="brand-badge">TP</div><span>TimeProof</span></div>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective 23 December 2026</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p><strong>TimeProof</strong> is a timestamp and GPS camera application that allows users to capture photos and videos with verified location (GPS coordinates and street address) and timestamp watermarks embedded directly onto the media.</p>
+    <p>This Privacy Policy explains how TimeProof handles your information. If you use TimeProof, you agree to the practices described below.</p>
+
+    <div class="summary">
+      <ul>
+        <li><strong>Offline-first:</strong> Photos, videos, notes, projects, and location watermarks stay exclusively on your device.</li>
+        <li><strong>No account required:</strong> We do not collect your name, email address, or media on our servers.</li>
+        <li><strong>Foreground location only:</strong> Precise GPS location is accessed only while you actively use the camera to watermark photos/videos — never in the background.</li>
+        <li><strong>Google services:</strong> Google AdMob (ads), Firebase Crashlytics (crash reports), and Google Analytics for Firebase (app usage) are used to support and improve the app.</li>
+      </ul>
+    </div>
+
+    <h2>Data Stored Locally on Your Device</h2>
+    <p>TimeProof stores the following data locally on your device only:</p>
+    <ul>
+      <li><strong>Captured media:</strong> Photos and videos saved to the app's private storage directory, and optionally duplicated to your device's photo library if you enable "Save to Gallery".</li>
+      <li><strong>Verification metadata:</strong> GPS coordinates, compass heading, altitude, timestamp, and reverse-geocoded street address embedded as watermarks and stored in a local SQLite database.</li>
+      <li><strong>Verification sidecar files:</strong> Cryptographic signatures and SHA-256 hashes stored alongside media files to verify authenticity.</li>
+      <li><strong>Notes and projects:</strong> Titles, notes, and project organization stored in a local database.</li>
+      <li><strong>App preferences:</strong> Settings such as coordinate format, image quality, and watermark layout stored locally on your device.</li>
+    </ul>
+    <p>We have no access to this local data. Uninstalling the app removes all app data from private storage.</p>
+
+    <h2>Device Permissions</h2>
+    <p>TimeProof requests the following device permissions strictly for core app functionality:</p>
+    <ul>
+      <li><strong>Camera:</strong> Used to capture photos and videos while the camera screen is open.</li>
+      <li><strong>Microphone:</strong> Used for recording audio in videos and for voice-to-text note input.</li>
+      <li><strong>Location (Precise / Fine &amp; Approximate / Coarse):</strong> Used in the <strong>foreground only</strong> while you actively use the camera to obtain real-time GPS coordinates (latitude, longitude, altitude) and street address to display on the camera preview and embed into captured media watermarks. TimeProof does <strong>not</strong> access or track your location in the background.</li>
+      <li><strong>Photos / Media Library:</strong> Used only if you enable "Save to Gallery" or choose media to import/export.</li>
+    </ul>
+
+    <h2>Third-Party Services &amp; Data Collected</h2>
+    <p>While TimeProof does not collect your media or location history on our own servers, the app integrates the following third-party services from Google, which may collect technical and diagnostic information when your device is online:</p>
+    <ul>
+      <li><strong>Google AdMob (Advertising):</strong> Displays ads to support app development. AdMob may collect device advertising identifiers (GAID on Android, IDFA on iOS), IP address, approximate location derived from IP, device/OS/app version, and ad interaction data (impressions, clicks). On iOS 14.5+, we request permission via Apple's App Tracking Transparency (ATT) framework before allowing personalized ads. On Android, you can opt out of personalized ads in <em>Google Settings &gt; Ads</em>.</li>
+      <li><strong>Firebase Crashlytics:</strong> Collects crash reports (stack traces, app version, device model, OS version, available memory/storage, and a Crashlytics installation identifier) to diagnose and fix crashes.</li>
+      <li><strong>Google Analytics for Firebase:</strong> Collects aggregated app usage metrics (app opens, screens viewed, feature usage, session duration, device model, OS version, app version, language, approximate country, and an app instance identifier) to improve the app. These events never include your photos, videos, notes, or precise GPS coordinates.</li>
+      <li><strong>OS Reverse Geocoding:</strong> When converting GPS coordinates to a street address, your device's operating system geocoding service (Google or Apple) receives the coordinates solely to return the address.</li>
+    </ul>
+    <p>See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>, <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob Data Practices</a>, and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.</p>
+
+    <h2>Security</h2>
+    <ul>
+      <li>Encryption keys are stored in your device's secure system keystore (Android Keystore / iOS Keychain).</li>
+      <li>Captured media can include a cryptographic signature and SHA-256 hash to verify integrity.</li>
+    </ul>
+
+    <h2>Data Sharing and Export</h2>
+    <p>TimeProof does not share your photos, videos, notes, or location data with any third party. Your captured content only leaves your device when you explicitly choose to share or export it using the system share or export features.</p>
+
+    <h2>Retention and Deletion</h2>
+    <ul>
+      <li><strong>Local data:</strong> Use the in-app <strong>Delete All</strong> option in settings to erase local app data, or uninstall the app.</li>
+      <li><strong>Crashlytics &amp; Analytics data:</strong> Crash reports are retained by Firebase for 90 days; analytics data linked to an app instance identifier is retained according to Firebase's standard retention period. To request deletion or ask questions about diagnostic data, contact us by email.</li>
+    </ul>
+
+    <h2>Children's Privacy</h2>
+    <p>TimeProof is not directed to children under the age of 13 and does not knowingly collect personal information from children under 13. If you are a parent or guardian and have concerns, please contact us at <a href="mailto:lichitech.vn@gmail.com">lichitech.vn@gmail.com</a>.</p>
+
+    <h2>Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised effective date.</p>
+
+    <h2>Contact Us</h2>
+    <p>If you have any questions or requests regarding this Privacy Policy, please contact us at <a href="mailto:lichitech.vn@gmail.com">lichitech.vn@gmail.com</a>.</p>
+  </div>
+</main>
+<footer>
+  <div class="wrap muted">© 2026 TimeProof · Your data stays on your device.</div>
+</footer>
+</body>
+</html>
