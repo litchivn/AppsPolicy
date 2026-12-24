@@ -2,7 +2,7 @@
 
 Publisher: Lichitech
 
-Last updated: 2026-12-22
+Last updated: 2026-12-24
 
 ## What stays on your device
 
@@ -10,7 +10,7 @@ You can play without an account. Your name is optional: use a nickname or leave 
 
 ## Usage statistics
 
-On Android and iOS, Tofu Math can send usage statistics through Google Firebase Analytics to help us find problems and improve the lessons. They include the screens and games opened, results such as the number of right and wrong answers, stars, scores, levels and answer time, a random app identifier, the device model, the system version and an approximate region derived from the IP address. Turn this off at any time in Settings under Share usage statistics. If the region set on your device is in the European Economic Area, the United Kingdom or Switzerland, it stays off until you turn it on.
+On Android and iOS, Tofu Math can send usage statistics through Google Firebase Analytics to help us find problems and improve the lessons. They include the screens and games opened, results such as the number of right and wrong answers, stars, scores, levels and answer time, a random app identifier, the device model, the system version and an approximate region derived from the IP address. Turn this off at any time in Settings under Share usage statistics. If the region set on your device is in the European Economic Area, the United Kingdom or Switzerland, usage statistics are always off.
 
 ## Ads
 
