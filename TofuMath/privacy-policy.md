@@ -18,7 +18,7 @@ On Android and iOS, Tofu Math may show ads from Google AdMob. Every player gets 
 
 ## Children
 
-Tofu Math is made for children and adults. We do not ask for contact details, do not offer chat and do not sell personal data. Parents can write to us with any question or to ask for data to be deleted.
+Tofu Math is made for children and adults. We do not ask for contact details, do not offer chat and do not sell personal data. Parents can write to us with any question about privacy.
 
 ## Reminders and links
 
