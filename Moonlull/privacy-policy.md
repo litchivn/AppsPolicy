@@ -1,10 +1,10 @@
-# Moonlull Privacy Policy
+# Moonlull and Lullpond Privacy Policy
 
 Publisher: Lichitech
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
-This policy covers Moonlull and its iPhone version, which is called Lullpond. The app has no account. **We never receive your name, your notes or how you felt.** The app shows a few ads and can send usage statistics, both through Google, as explained below. Everything else works without internet.
+This policy covers Moonlull and its iPhone and iPad version, which is called Lullpond. The app has no account. **We never receive your name, your notes or how you felt.** The app shows a few ads and can send usage statistics, both through Google, as explained below. Everything else works without internet.
 
 ## Data kept on your phone
 
@@ -14,13 +14,13 @@ Your name (if you enter one), sessions you have heard, how you felt afterwards, 
 
 When you are online, two pages show a small banner from Google AdMob. There are none in the player, the breathing exercises or the memory box. To show and measure ads and to prevent fraud, Google may collect your device's advertising ID, IP address (from which it estimates a general location), information about the device and the app's performance, and how you interact with ads. We ask Google only for ads suitable for a general audience.
 
-Where the law requires it, the app asks for your consent before it requests ads, and you can change your answer in Settings, under "Ad privacy choices". You can also delete or limit the advertising ID in your phone's settings. [How Google uses this data](https://policies.google.com/technologies/partner-sites).
+Where the law requires it, the app asks for your consent before it requests ads, and you can change your answer in Settings, under "Ad privacy choices". On Android you can also delete or limit the advertising ID in your phone's settings. On iPhone and iPad the app asks whether it may track you. Google receives the advertising ID only if you allow it, and you can change your answer in the Settings app, under Privacy & Security, Tracking. The app works the same either way. [How Google uses this data](https://policies.google.com/technologies/partner-sites).
 
 ## Usage statistics
 
 With Google Firebase Analytics we count which sessions, sounds and breathing exercises are used, for how long and whether they were finished, which main pages are opened, when a banner is shown or tapped, and the language chosen at the start. Google adds a random number for this installation, the device model, system version, app version and general location. Your name, notes, feelings and the names of your mixes are never included, and the statistics are not used for ads.
 
-You can turn this off at any time in Settings, under "Share usage statistics". Where the law requires consent, it stays off until you turn it on. [How Google protects Firebase data](https://firebase.google.com/support/privacy).
+You can turn this off at any time in Settings, under "Share usage statistics". On iPhone and iPad, and where the law requires consent, it stays off until you turn it on. [How Google protects Firebase data](https://firebase.google.com/support/privacy).
 
 ## Operating system backup
 
@@ -36,7 +36,7 @@ The app may show the app store's rating dialog. If you email us, we use your add
 
 ## Children
 
-Moonlull is not directed at children under 13.
+The app is not directed at children under 13.
 
 ## Deleting your data
 
